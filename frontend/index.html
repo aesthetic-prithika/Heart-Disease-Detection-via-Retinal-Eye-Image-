@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Heart Disease Retinal Detection</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>Heart Disease Detection Using Retinal Images</h1>
+
+    <div class="upload-box">
+        <input type="file" id="imageInput">
+        <button onclick="predictImage()">Predict</button>
+    </div>
+
+    <div class="preview-section">
+        <img id="preview" src="" alt="Preview Image">
+    </div>
+
+    <div class="result-box">
+        <h2 id="result">Prediction Result</h2>
+        <p id="confidence"></p>
+        <p id="cnn"></p>
+        <p id="rnn"></p>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
